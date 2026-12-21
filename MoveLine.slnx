@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MoveLine.vcxproj" Id="84104250-8331-4848-8fea-2b5eccffabeb" />
+</Solution>
